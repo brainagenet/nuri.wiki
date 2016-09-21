@@ -1,5 +1,6 @@
-# How to apply Java Cryptography Extension (JCE)
+# How to Encrypt and Decrypt with AES Algorithm in JAVA
 
+기본적으로 128-bit(16 bytes) Key는 문제없이 동작하지만 그 이상일 경우, `java.security.InvalidKeyException: Illegal key size` 예외가 발생한다. 그럴 경우 아래의 경로에서 policy file을 다운로드 받아 설치하면 된다.
 
 ## Download policy file
 
@@ -10,8 +11,6 @@
 ## Install policy file
 
 다운로드 받은 policy 압축 파일을 압축을 풀고 `$JAVA_HOME/jre/lib/security`에 파일을 `덮어쓰기`하면 됩니다.
-
-## 확인
 
 ## References
 
